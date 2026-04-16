@@ -1,5 +1,5 @@
 // Removed icon dependency for simplicity
-
+import Image from "next/image";
 export default function PersonalAcademicPortfolio() {
   const researchAreas = [
     "Aircraft Design and Optimization",
@@ -116,7 +116,7 @@ export default function PersonalAcademicPortfolio() {
         </div>
       </header>
 
-      <section className="mx-auto grid max-w-6xl gap-10 px-6 py-20 md:grid-cols-[1.35fr_0.95fr] md:py-28">
+      <section className="mx-auto grid max-w-6xl gap-10 px-6 py-20 md:grid-cols-[1.15fr_0.85fr] md:items-center md:py-28">
         <div>
           <div className="mb-5 inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-sm text-slate-700">
             Auburn University • Advanced Air Mobility • Electric Propulsion
@@ -146,38 +146,16 @@ export default function PersonalAcademicPortfolio() {
           </div>
         </div>
 
-        <div className="grid gap-4">
-          <div className="rounded-3xl border border-slate-200 bg-slate-50 p-6">
-            <div className="flex items-center gap-3 text-slate-800">
-              
-              <span className="font-medium">Education</span>
-            </div>
-            <p className="mt-3 text-sm leading-7 text-slate-600">
-              PhD in Aerospace Engineering, Auburn University<br />
-              Expected July 2027
-            </p>
-            <p className="mt-3 text-sm leading-7 text-slate-600">
-              MS in Aerospace Engineering, Auburn University<br />
-              GPA: 3.9 / 4.0
-            </p>
-          </div>
-          <div className="rounded-3xl border border-slate-200 bg-slate-50 p-6">
-            <div className="flex items-center gap-3 text-slate-800">
-              
-              <span className="font-medium">Core Focus</span>
-            </div>
-            <p className="mt-3 text-sm leading-7 text-slate-600">
-              Advanced aircraft design, electrified propulsion, mission analysis, subscale validation, and control-oriented simulation.
-            </p>
-          </div>
-          <div className="rounded-3xl border border-slate-200 bg-slate-50 p-6">
-            <div className="flex items-center gap-3 text-slate-800">
-              
-              <span className="font-medium">Highlights</span>
-            </div>
-            <p className="mt-3 text-sm leading-7 text-slate-600">
-              Outstanding Doctoral Student Award, VFS scholarships, GoAERO winner, and multiple peer-reviewed journal and conference publications.
-            </p>
+        <div className="flex justify-center md:justify-end">
+          <div className="overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-3 shadow-lg">
+            <Image
+              src="/Rajan.jpg"
+              alt="Rajan Bhandari"
+              width={300}
+              height={350}
+              className="h-auto w-[280px] rounded-[1.5rem] object-cover md:w-[340px]"
+              priority
+            />
           </div>
         </div>
       </section>
