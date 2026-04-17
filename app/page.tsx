@@ -59,28 +59,116 @@ export default function PersonalAcademicPortfolio() {
   ];
 
   const awards = [
-    "Outstanding Doctoral Student Award, Auburn University (2026)",
-    "M.A. “Tony” McVeigh Scholarship, Vertical Flight Society (2026)",
-    "GoAERO Stage 2 Competition Winner (2025)",
-    "Best Poster Presentation, Aerospace Engineering, Auburn University (Spring 2025)",
-    "NASA U.S. University Innovation Award, GoAERO Stage 1 (2025)",
-    "Barry J. Baskett Scholarship, Vertical Flight Society (2024)",
-    "VFS Design Build Vertical Flight Competition Winner (2023)",
-  ];
+  "Outstanding Doctoral Student Award, Auburn University (2026)",
+  'M.A. "Tony" McVeigh Scholarship, Vertical Flight Society (2026)',
+  "GoAERO Stage 2 Competition Winner (2025)",
+  "Best Poster Presentation, Aerospace Engineering, Auburn University (Spring 2025)",
+  "NASA U.S. University Innovation Award, GoAERO Stage 1 (2025)",
+  "Barry J. Baskett Scholarship, Vertical Flight Society (2024)",
+  "Best Poster Presentation, Aerospace Engineering, Auburn University (Fall 2023)",
+  "VFS Design Build Vertical Flight Competition Winner (2023)",
+];
 
   const journalPapers = [
-    "Optimization of Lift-Plus-Cruise VTOL Aircraft with Electrified Propulsion — AIAA Journal of Aircraft (2024)",
-    "Piloted Simulation-Based Assessment of Simplified Vehicle Operations for Urban Air Mobility — AIAA Journal of Aerospace Information Systems (2024)",
-    "Flight Testing a Trajectory Control System on a Subscale Transitioning VTOL Aircraft — AIAA Journal of Guidance, Control, and Dynamics (2025)",
+    {
+      citation:
+        'Bhandari, R., Mishra, A.A., and Chakraborty, I., "Optimization of Lift-Plus-Cruise VTOL Aircraft with Electrified Propulsion," AIAA Journal of Aircraft, Article in Advance, Jan 18, 2024.',
+      doi: "10.2514/1.C037343",
+      url: "https://doi.org/10.2514/1.C037343",
+    },
+    {
+      citation:
+        'Chakraborty, I., Comer, A., Bhandari, R., Putra, S.H., Mishra, A.A., Schaller, R., Sizoo, D., and McGuire, R., "Piloted Simulation-Based Assessment of Simplified Vehicle Operations for Urban Air Mobility," AIAA Journal of Aerospace Information Systems, Article in Advance, Jan 17, 2024.',
+      doi: "10.2514/1.I011249",
+      url: "https://doi.org/10.2514/1.I011249",
+    },
+    {
+      citation:
+        'Comer, A., Chakraborty, I., Putra, S.H., Bhandari, R., Kunwar, B., and Davis, B., "Flight Testing a Trajectory Control System on a Subscale Transitioning VTOL Aircraft," AIAA Journal of Guidance, Control, and Dynamics, Oct 14, 2025.',
+      doi: "10.2514/1.G009060",
+      url: "https://doi.org/10.2514/1.G009060",
+    },
   ];
 
   const conferencePapers = [
-    "Multiscale Design and Optimization of a VTOL Aircraft for Disaster Relief — VFS Transformative Vertical Flight 2026",
-    "Probabilistic Optimization of a Hybrid-Electric Canard-Wing General Aviation Aircraft — AIAA SCITECH 2026",
-    "Sizing and Optimization of a Subscale VTOL Aircraft with COTS Components using the PEACE Framework — AIAA AVIATION 2025",
-    "Sizing and Analysis of VTOL Configurations for Mars and Titan using the PEACE Framework — AIAA AVIATION 2025",
-    "Sizing and Optimization of Multiple eVTOL Configurations for Urban Air Mobility Applications — AIAA SCITECH 2025",
-    "Integrated Vehicle and Subsystems Sizing and Optimization for Advanced Air Mobility Aircraft — AIAA SCITECH 2024",
+    {
+      citation:
+        'Bhandari, R. and Chakraborty, I., "Multiscale Design and Optimization of a VTOL Aircraft for Disaster Relief," VFS Transformative Vertical Flight 2026, San Jose, CA, January 27–29, 2026.',
+      doi: null,
+      url: null,
+    },
+    {
+      citation:
+        'Bhandari, R., Kunwar, B., and Chakraborty, I., "Probabilistic Optimization of a Hybrid-Electric Canard-Wing General Aviation Aircraft," AIAA SCITECH 2026, Orlando, FL, Jan 12–17, 2026.',
+      doi: "AIAA 2026-1300",
+      url: "https://doi.org/10.2514/6.2026-1300",
+    },
+    {
+      citation:
+        'Bhandari, R., Davis, B.M., Putra, S.H., and Chakraborty, I., "Sizing and Optimization of a Subscale VTOL Aircraft with COTS Components using the PEACE Framework," AIAA AVIATION 2025, Las Vegas, NV, July 21–25, 2025.',
+      doi: "AIAA-2025-3699",
+      url: "https://doi.org/10.2514/6.2025-3699",
+    },
+    {
+      citation:
+        'Bhandari, R., Chakraborty, I., and Cornelius, J.K., "Sizing and Analysis of VTOL Configurations for Mars and Titan using the PEACE Framework," AIAA AVIATION 2025, Las Vegas, NV, July 21–25, 2025.',
+      doi: "AIAA-2025-3700",
+      url: "https://doi.org/10.2514/6.2025-3700",
+    },
+    {
+      citation:
+        'Chakraborty, I., Mishra, A.A., and Bhandari, R., "Sizing and Analysis of a Hybrid-Electric Single Main Rotor NOTAR Helicopter using the PEACE Framework," AIAA AVIATION 2025, Las Vegas, NV, July 21–25, 2025.',
+      doi: "AIAA-2025-3701",
+      url: "https://doi.org/10.2514/6.2025-3701",
+    },
+    {
+      citation:
+        'Davis, B., Bhandari, R., and Chakraborty, I., "Development and Testing of a Hybrid Electric Propulsion Architecture for Subscale eVTOL," AIAA SCITECH 2025, Orlando, FL, Jan 6–10, 2025.',
+      doi: "AIAA-2025-2707",
+      url: "https://doi.org/10.2514/6.2025-2707",
+    },
+    {
+      citation:
+        'Bhandari, R. and Chakraborty, I., "Sizing and Optimization of Multiple eVTOL Configurations for Urban Air Mobility Applications," AIAA SCITECH 2025, Orlando, FL, Jan 6–10, 2025.',
+      doi: "AIAA-2025-1434",
+      url: "https://doi.org/10.2514/6.2025-1434",
+    },
+    {
+      citation:
+        'Comer, A., Chakraborty, I., Putra, S.H., Bhandari, R., Kunwar, B., and Davis, B., "Flight Testing of a Simplified Vehicle Operations Flight Control System on a Subscale Lift-Plus-Cruise Unmanned Air Vehicle," AIAA AVIATION 2024, Las Vegas, NV, Jul 29 – Aug 2, 2024.',
+      doi: "AIAA-2024-4563",
+      url: "https://doi.org/10.2514/6.2024-4563",
+    },
+    {
+      citation:
+        'Comer, A., Chakraborty, I., Kovryzhenko, Y., Taheri, E., Putra, S.H., Bhandari, R., and Kunwar, B., "Flight Testing of Explicit Model-Following Trajectory Control System for Lift-Plus-Cruise and Tilt-Wing Configurations," VFS Forum 80, Montreal, Canada, May 7–9, 2024.',
+      doi: "F-0080-2024-1306",
+      url: null,
+    },
+    {
+      citation:
+        'Comer, A., Bhandari, R., Putra, S.H., and Chakraborty, I., "Design, Control Law Development, and Flight Testing of a Subscale Lift-Plus-Cruise Aircraft," AIAA SCITECH 2024, Orlando, FL, Jan 8–12, 2024.',
+      doi: "AIAA-2024-2644",
+      url: "https://doi.org/10.2514/6.2024-2644",
+    },
+    {
+      citation:
+        'Bhandari, R., Putra, S.H., and Chakraborty, I., "Integrated Vehicle and Subsystems Sizing and Optimization for Advanced Air Mobility Aircraft," AIAA SCITECH 2024, Orlando, FL, Jan 8–12, 2024.',
+      doi: "AIAA-2024-1085",
+      url: "https://doi.org/10.2514/6.2024-1085",
+    },
+    {
+      citation:
+        'Kunwar, B., Mishra, A.A., Bhandari, R., and Chakraborty, I., "Sizing and Analysis of an Advanced Air Mobility Aircraft Using Parametric Aero-Propulsive Model," AIAA AVIATION 2023, San Diego, CA, June 12–16, 2023.',
+      doi: "AIAA-2023-3662",
+      url: "https://doi.org/10.2514/6.2023-3662",
+    },
+    {
+      citation:
+        'Bhandari, R., Mishra, A.A., and Chakraborty, I., "Genetic Algorithm Optimization of Lift-Plus-Cruise VTOL Aircraft with Electrified Propulsion," AIAA SCITECH 2023, National Harbor, MD, Jan 23–27, 2023.',
+      doi: "AIAA-2023-0398",
+      url: "https://doi.org/10.2514/6.2023-0398",
+    },
   ];
 
   const skills = [
@@ -96,6 +184,48 @@ export default function PersonalAcademicPortfolio() {
     "Battery testing",
     "Subscale aircraft assembly",
   ];
+
+  const PaperCard = ({ paper, index }) => (
+    <div className="rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-7 text-slate-700">
+      <span className="mr-2 font-semibold text-slate-400">{index + 1}.</span>
+      {paper.citation}
+      {paper.doi && (
+        <div className="mt-2">
+          {paper.url ? (
+            <a
+              href={paper.url}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-blue-200 bg-blue-50 px-3 py-0.5 text-xs font-medium text-blue-700 transition hover:bg-blue-100 hover:text-blue-900"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                className="h-3 w-3 flex-shrink-0"
+              >
+                <path
+                  fillRule="evenodd"
+                  d="M4.25 5.5a.75.75 0 00-.75.75v8.5c0 .414.336.75.75.75h8.5a.75.75 0 00.75-.75v-4a.75.75 0 011.5 0v4A2.25 2.25 0 0112.75 17h-8.5A2.25 2.25 0 012 14.75v-8.5A2.25 2.25 0 014.25 4h5a.75.75 0 010 1.5h-5z"
+                  clipRule="evenodd"
+                />
+                <path
+                  fillRule="evenodd"
+                  d="M6.194 12.753a.75.75 0 001.06.053L16.5 4.44v2.81a.75.75 0 001.5 0v-4.5a.75.75 0 00-.75-.75h-4.5a.75.75 0 000 1.5h2.553l-9.056 8.194a.75.75 0 00-.053 1.06z"
+                  clipRule="evenodd"
+                />
+              </svg>
+              {paper.doi}
+            </a>
+          ) : (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-0.5 text-xs font-medium text-slate-500">
+              {paper.doi}
+            </span>
+          )}
+        </div>
+      )}
+    </div>
+  );
 
   return (
     <div className="min-h-screen bg-white text-slate-900">
@@ -192,7 +322,6 @@ export default function PersonalAcademicPortfolio() {
         <div className="grid gap-6 lg:grid-cols-[1fr_1fr]">
           <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
             <div className="flex items-center gap-3">
-              
               <h3 className="text-2xl font-semibold tracking-tight">Experience</h3>
             </div>
             <div className="mt-6 space-y-6">
@@ -217,7 +346,6 @@ export default function PersonalAcademicPortfolio() {
 
           <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
             <div className="flex items-center gap-3">
-              
               <h3 className="text-2xl font-semibold tracking-tight">Skills</h3>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
@@ -248,24 +376,38 @@ export default function PersonalAcademicPortfolio() {
       </section>
 
       <section id="publications" className="mx-auto max-w-6xl px-6 py-14">
-        <div className="grid gap-6 lg:grid-cols-2">
+        <h3 className="text-2xl font-semibold tracking-tight md:text-3xl">Publications</h3>
+        <p className="mt-2 text-slate-600">
+          Click the DOI badge on any paper to view it on the publisher's website.
+        </p>
+
+        <div className="mt-8">
           <div className="rounded-[2rem] border border-slate-200 bg-slate-50 p-8">
-            <h3 className="text-2xl font-semibold tracking-tight">Journal Publications</h3>
+            <div className="flex items-center justify-between">
+              <h4 className="text-xl font-semibold tracking-tight">Journal Publications</h4>
+              <span className="rounded-full bg-slate-200 px-3 py-1 text-xs font-medium text-slate-600">
+                {journalPapers.length} papers
+              </span>
+            </div>
             <div className="mt-6 space-y-4">
-              {journalPapers.map((paper) => (
-                <div key={paper} className="rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-7 text-slate-700">
-                  {paper}
-                </div>
+              {journalPapers.map((paper, i) => (
+                <PaperCard key={i} paper={paper} index={i} />
               ))}
             </div>
           </div>
+        </div>
+
+        <div className="mt-6">
           <div className="rounded-[2rem] border border-slate-200 bg-slate-50 p-8">
-            <h3 className="text-2xl font-semibold tracking-tight">Selected Conference Papers</h3>
+            <div className="flex items-center justify-between">
+              <h4 className="text-xl font-semibold tracking-tight">Conference Publications</h4>
+              <span className="rounded-full bg-slate-200 px-3 py-1 text-xs font-medium text-slate-600">
+                {conferencePapers.length} papers
+              </span>
+            </div>
             <div className="mt-6 space-y-4">
-              {conferencePapers.map((paper) => (
-                <div key={paper} className="rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-7 text-slate-700">
-                  {paper}
-                </div>
+              {conferencePapers.map((paper, i) => (
+                <PaperCard key={i} paper={paper} index={i} />
               ))}
             </div>
           </div>
@@ -291,19 +433,19 @@ export default function PersonalAcademicPortfolio() {
           </p>
           <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
             <a href="mailto:rzb0109@auburn.edu" className="rounded-3xl bg-white/5 p-4 transition hover:bg-white/10">
-              <div className="flex items-center gap-3 text-slate-300"> Email</div>
+              <div className="flex items-center gap-3 text-slate-300">Email</div>
               <p className="mt-2 text-sm text-white">rzb0109@auburn.edu</p>
             </a>
             <div className="rounded-3xl bg-white/5 p-4">
-              <div className="flex items-center gap-3 text-slate-300"> Location</div>
+              <div className="flex items-center gap-3 text-slate-300">Location</div>
               <p className="mt-2 text-sm text-white">Auburn, Alabama</p>
             </div>
             <a href="https://www.linkedin.com/in/rajan-bhandari-4681b6a9" target="_blank" rel="noreferrer" className="rounded-3xl bg-white/5 p-4 transition hover:bg-white/10">
-              <div className="flex items-center gap-3 text-slate-300"> LinkedIn</div>
+              <div className="flex items-center gap-3 text-slate-300">LinkedIn</div>
               <p className="mt-2 text-sm text-white">View profile</p>
             </a>
             <a href="https://scholar.google.com/citations?user=RTThxIsAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer" className="rounded-3xl bg-white/5 p-4 transition hover:bg-white/10">
-              <div className="flex items-center gap-3 text-slate-300"> Google Scholar</div>
+              <div className="flex items-center gap-3 text-slate-300">Google Scholar</div>
               <p className="mt-2 text-sm text-white">View publications</p>
             </a>
           </div>
